@@ -1,5 +1,0 @@
-# Kök: yalnızca işletim sistemi çöpü. Proje kuralları her projenin kendi
-# klasöründeki .gitignore dosyasında (ör. piano-flow/.gitignore).
-.DS_Store
-Thumbs.db
-*.log
